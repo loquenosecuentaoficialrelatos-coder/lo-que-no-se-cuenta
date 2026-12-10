@@ -5,7 +5,7 @@ h2 { font-size: 1.2em; margin-top: 32px; color: #c9a227; }
 .lema { color: #a0a0a0; font-style: italic; }
 a { color: #c9a227; }
 footer { max-width: 680px; margin: 0 auto; padding: 16px 20px 48px; border-top: 1px solid #2a2a2e; }
-.boton { display: inline-block; margin-top: 16px; padding: 12px 22px; border: 2px solid #c9a227; border-radius: 6px; font-weight: bold; text-decoration: none; }
+.boton { display: inline-block; margin: 16px 12px 0 0; padding: 12px 22px; border: 2px solid #c9a227; border-radius: 6px; font-weight: bold; text-decoration: none; }
 .boton:hover, .boton:focus { background: #c9a227; color: #0e0e10; }
 footer { font-size: .9em; color: #a0a0a0; }
 .marca { font-size: 1.1em; color: #e6e6e6; }
